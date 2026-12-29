@@ -10,3 +10,5 @@ This is one of my beginner HTML projects.
 - Input fields and buttons
 
 I'm learning HTML step by step and building small projects to improve my web development skills!
+
+Check it out live here: [View the project](https://airamonroe.github.io/my-html-lists-project/)
